@@ -70,7 +70,7 @@ class Minesweeper:
                     break
                 if self.is_won():
                     self.print_board(reveal=True)
-                    print("Congratulations! You revealed all the safe cells. You win!")
+                    print("Congratulations! You've won the game.")
                     break
             except ValueError:
                 print("Invalid input. Please enter numbers only.")
